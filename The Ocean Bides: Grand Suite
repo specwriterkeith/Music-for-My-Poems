@@ -1,0 +1,47 @@
+X:1
+T:The Ocean Bides: Grand Suite
+C:Lyrics by Keith Robinson
+M:3/4
+L:1/8
+Q:1/4=64
+K:Am
+%%score {V1 | V2}
+
+% --- MOVEMENT I: THE ANCIENT CALM ---
+% Focus on the "Scottish Snap" rhythm
+V:1 name="Piano RH"
+|: "pp" z C > A2 E2 | (D4 E) z | z C > A2 E2 | G6 |
+| z E > G2 c2 | (B4 A) z | (3BAG E2 D2 | A6 :|
+V:2 name="Piano LH" clef=bass
+|: A,,2 <E, A, B,>2 z2 | A,,2 <E, A, B,>2 z2 | G,,2 <D, G, A,>2 z2 | G,,2 <D, G, A,>2 z2 :|
+
+% --- MOVEMENT II: THE LAMENT (Creatures Fleeing) ---
+[M:4/4] [Q:1/4=50] [K:Em]
+V:1
+| "Lento" G2 (3FGE (B4 | G2) (3FGE (B4 | 
+| "dim." (3_BAG (3_FED E4 | (3_BAG (3_FED E4 |
+| "gasping" z E/G/ B/e/ _B/ =B4 | z E/G/ B/e/ _B/ =B4 |
+| (3gfe (3dcB (3AGF (3EDC | B,8 |
+V:2
+| E,,2 <G, B, D>2 <G, B, D>2 z2 | E,,2 <G, B, D>2 <G, B, D>2 z2 |
+| C,,2 <E, G, _B,>2 <E, G, _B,>2 z2 | C,,2 <E, G, _B,>2 <E, G, _B,>2 z2 |
+| A,,,2 <E,, A,, C,>2 <E,, A,, C,>2 z2 | G,,,2 <D,, G,, B,,>2 <D,, G,, B,,>2 z2 |
+| F,,4 E,,4 | D,,4 C,,4 | [B,,,8B,,8] |
+
+% --- MOVEMENT III: THE VENGEANCE ---
+[M:3/4] [Q:1/4=76] [K:Dm]
+V:1
+| "f" (3DEF A2 d2 | (3ed^c A4 | "ff" (3def a2 g2 | f2 e2 d2 |
+| "accel." (3DEF (3FED (3A,B,C | D6 | (3def (3fed (3abc' | d'6 |
+V:2
+| D,,2 <F, A, D>2 <F, A, D>2 | A,,2 <E, A, ^C>2 <E, A, ^C>2 | Bb,,2 <D, F, Bb,>2 <D, F, Bb,>2 | G,,2 <B,, D, G,>2 <B,, D, G,>2 |
+| D,,6 | D,,6 | [D,,6D,6] | [D,,6D,6] |
+
+% --- MOVEMENT IV: THE ETERNAL BIDING ---
+[M:3/4] [Q:1/4=54] [K:Am]
+V:1
+| "ppp" z e > c'2 g2 | (f4 e) z | z c > a2 e2 | d6 |
+| (3edB G2 E2 | A6- | A6 | !fine! z6 |
+V:2
+| A,,2 <E, A, B,>2 z2 | A,,2 <E, A, B,>2 z2 | G,,2 <D, G, A,>2 z2 | A,,6- | A,,6- | A,,6 | !fine! z6 |
+
